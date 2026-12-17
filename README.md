@@ -1,4 +1,4 @@
-# **Java Problem Solving Assignment**
+# **Java Problem Solving**
 
 This Java project contains solutions to 15 programming problems based on basic to intermediate Java concepts, including arrays, string manipulation, search and sorting algorithms, pattern generation, and more.
 
